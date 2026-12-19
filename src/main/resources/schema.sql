@@ -1,0 +1,14 @@
+DROP TABLE IF EXISTS test_table;
+
+CREATE TABLE test_table (
+    id INT NOT NULL AUTO_INCREMENT,
+    name VARCHAR(100),
+    old INT,
+    PRIMARY KEY (id)
+);
+
+CREATE TABLE IF NOT EXISTS dictionary_words (
+    id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    reading VARCHAR(100) NOT NULL,
+    word VARCHAR(100) NOT NULL
+);
